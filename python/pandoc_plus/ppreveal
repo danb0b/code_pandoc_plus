@@ -19,7 +19,7 @@ initfile = module.__file__
 module_path = '/'.join(os.path.normpath(initfile).split(os.path.sep)[:-1])
 support_path = '/'.join([module_path,'support'])
 revealjs_path = 'file:///' + '/'.join([support_path,'node_modules','reveal.js'])
-mathjax_path = 'file:///'+'/'.join([support_path,'node_modules','mathjax','es5','tex-chtml-full.js'])
+mathjax_path = 'file:///'+'/'.join([support_path,'node_modules','mathjax','tex-chtml.js'])
 
 s = os.path.abspath(os.path.normpath(os.path.expanduser('~/mytex')))+'//:'+os.path.join(module_path,'support','texmf')+'//:'
 os.environ["TEXINPUTS"] = s
